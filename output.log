@@ -1,8 +1,8 @@
 YouTube Podcast Scraper v1.0
-运行时间: 2026-11-29T09:48:46.165547
+运行时间: 2026-11-30T10:59:44.780264
 仓库根目录: /home/runner/work/hermes-podcast-scraper/hermes-podcast-scraper
 
-已处理视频: 380 个
+已处理视频: 383 个
 
 🔍 搜索: 品牌运营 创业故事 企业家 深度访谈
    找到 3 个视频
@@ -25,34 +25,52 @@ YouTube Podcast Scraper v1.0
 🔍 搜索: business growth mindset leadership brand story
    找到 3 个视频
 
-📊 本次待处理新视频: 3 个
+📊 本次待处理新视频: 5 个
 
-📹 [Vv3CEAS_w34] Sam Altman - How to Start a Startup
-   频道: Relentless | 播放: 569918
+📹 [SRA8rPoTbbg] 97年华人小伙在美国，大学没毕业，野路子翻身赚了138亿美金...从要跟别人合租，到和美国*军方做生意，比尔盖茨、马斯克、Sam Altman天天跟在他背后，成全球最年轻的亿万富豪，靠的是...
+   频道: 澳洲Henry | 播放: 230296
     Downloading subtitles (no cookies)...
   yt-dlp exit code: 1
   yt-dlp ERROR: WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
   No subtitle files downloaded
    ⚠️ 无逐字稿（可能没有字幕）
-  ✅ 已保存: wiki/来源/播客/2026-11-29 Sam Altman - How to Start a Startup.md
+  ✅ 已保存: wiki/来源/播客/2026-11-30 97年华人小伙在美国，大学没毕业，野路子翻身赚了138亿美金...从要跟别人合租，到和美国*军方做生意，比尔盖茨、马斯克.md
 
-📹 [tll0B6RSF48] 精读系列《关键对话》
-   频道: 每日一读 | 播放: 876
+📹 [ptwS_o3JcRg] Exclusive Interview with Amazon CTO Werner Vogels: How Is the World's Largest Cloud Giant Buildin...
+   频道: 硅谷101 | 播放: 25800
     Downloading subtitles (no cookies)...
   yt-dlp exit code: 1
   yt-dlp ERROR: WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
   No subtitle files downloaded
    ⚠️ 无逐字稿（可能没有字幕）
-  ✅ 已保存: wiki/来源/播客/2026-11-29 精读系列《关键对话》.md
+  ✅ 已保存: wiki/来源/播客/2026-11-30 Exclusive Interview with Amazon CTO Werner Vogels: How Is th.md
 
-📹 [ri1LHQ6D3DA] ▶   50個越早知道越好的賺錢知識，看懂金錢與商業的底層規律  【财富起跑线】
-   频道: 财富起跑线 | 播放: 8
+📹 [fhcxIFz9Xb0] 没人教你经商，死磕这5件事练出商人视角，走到哪里都有商机~ #赚钱 #商业思维 #认知觉醒 #智慧
+   频道: 谋略真经 | 播放: 7432
     Downloading subtitles (no cookies)...
   yt-dlp exit code: 1
   yt-dlp ERROR: WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
   No subtitle files downloaded
    ⚠️ 无逐字稿（可能没有字幕）
-  ✅ 已保存: wiki/来源/播客/2026-11-29 ▶   50個越早知道越好的賺錢知識，看懂金錢與商業的底層規律  【财富起跑线】.md
+  ✅ 已保存: wiki/来源/播客/2026-11-30 没人教你经商，死磕这5件事练出商人视角，走到哪里都有商机~ #赚钱 #商业思维 #认知觉醒 #智慧.md
 
-✅ 完成！成功处理 3/3 个视频
-   累计已处理: 383 个
+📹 [sw3g9j6sC_o] Scaling a Startup? Fix the Company Before Adding AI | Stefan Langin
+   频道: Founders at the Helm Podcast | 播放: 8
+    Downloading subtitles (no cookies)...
+  yt-dlp exit code: 1
+  yt-dlp ERROR: WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+  No subtitle files downloaded
+   ⚠️ 无逐字稿（可能没有字幕）
+  ✅ 已保存: wiki/来源/播客/2026-11-30 Scaling a Startup? Fix the Company Before Adding AI | Stefan.md
+
+📹 [l8Wj-7eyKWg] 刘丰对话云莉雅 2026 | 财富能量与内在智慧
+   频道: 刘丰老师海外频道（理论内容发布） | 播放: 6
+    Downloading subtitles (no cookies)...
+  yt-dlp exit code: 1
+  yt-dlp ERROR: WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+  No subtitle files downloaded
+   ⚠️ 无逐字稿（可能没有字幕）
+  ✅ 已保存: wiki/来源/播客/2026-11-30 刘丰对话云莉雅 2026 | 财富能量与内在智慧.md
+
+✅ 完成！成功处理 5/5 个视频
+   累计已处理: 388 个

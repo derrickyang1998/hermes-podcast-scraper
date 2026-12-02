@@ -1,8 +1,8 @@
 YouTube Podcast Scraper v1.0
-运行时间: 2026-12-01T18:33:48.450139
+运行时间: 2026-12-02T23:50:04.693501
 仓库根目录: /home/runner/work/hermes-podcast-scraper/hermes-podcast-scraper
 
-已处理视频: 388 个
+已处理视频: 390 个
 
 🔍 搜索: 品牌运营 创业故事 企业家 深度访谈
    找到 3 个视频
@@ -25,25 +25,16 @@ YouTube Podcast Scraper v1.0
 🔍 搜索: business growth mindset leadership brand story
    找到 3 个视频
 
-📊 本次待处理新视频: 2 个
+📊 本次待处理新视频: 1 个
 
-📹 [kMh6y5trP_g] BIG CHANGE - Motivational Leadership Video
-   频道: J.B. Kellogg | 播放: 340174
+📹 [975JCNNHSdA] Why Small Creators Beat Big Influencers | Mud Pie CMO Jennifer Glover
+   频道: Building Brand Advocacy Podcast | 播放: 7
     Downloading subtitles (no cookies)...
   yt-dlp exit code: 1
-  yt-dlp ERROR: WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+  yt-dlp ERROR: WARNING: [youtube] 975JCNNHSdA: Unable to download webpage: HTTP Error 429: Too Many Requests (caused by <HTTPError 429: Too Many Requests>)
   No subtitle files downloaded
    ⚠️ 无逐字稿（可能没有字幕）
-  ✅ 已保存: wiki/来源/播客/2026-12-01 BIG CHANGE - Motivational Leadership Video.md
+  ✅ 已保存: wiki/来源/播客/2026-12-02 Why Small Creators Beat Big Influencers | Mud Pie CMO Jennif.md
 
-📹 [6EyFDlUIpn8] 2022年要做好品牌独立站出海， 把握这五个趋势， 让你的DTC品牌脱颖而出！
-   频道: 泰普勒跨境六哥 | 播放: 527
-    Downloading subtitles (no cookies)...
-  yt-dlp exit code: 1
-  yt-dlp ERROR: WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
-  No subtitle files downloaded
-   ⚠️ 无逐字稿（可能没有字幕）
-  ✅ 已保存: wiki/来源/播客/2026-12-01 2022年要做好品牌独立站出海， 把握这五个趋势， 让你的DTC品牌脱颖而出！.md
-
-✅ 完成！成功处理 2/2 个视频
-   累计已处理: 390 个
+✅ 完成！成功处理 1/1 个视频
+   累计已处理: 391 个

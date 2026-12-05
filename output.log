@@ -1,8 +1,8 @@
 YouTube Podcast Scraper v1.0
-运行时间: 2026-12-04T02:49:27.732491
+运行时间: 2026-12-05T10:08:35.971505
 仓库根目录: /home/runner/work/hermes-podcast-scraper/hermes-podcast-scraper
 
-已处理视频: 391 个
+已处理视频: 393 个
 
 🔍 搜索: 品牌运营 创业故事 企业家 深度访谈
    找到 3 个视频
@@ -25,25 +25,52 @@ YouTube Podcast Scraper v1.0
 🔍 搜索: business growth mindset leadership brand story
    找到 3 个视频
 
-📊 本次待处理新视频: 2 个
+📊 本次待处理新视频: 5 个
 
-📹 [8XyiBBhmBQ0] How To Start A Successful Clothing Brand - Rare Rabbit Founder Reveals His Secrets
-   频道: Nikhil Kamath Clips | 播放: 351965
+📹 [Sb9IF7wBnus] Why All Brands Should Study Stanley Cup CEO Terence Reilly's Marketing Masterclass
+   频道: Forbes | 播放: 3067446
     Downloading subtitles (no cookies)...
   yt-dlp exit code: 1
   yt-dlp ERROR: WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
   No subtitle files downloaded
    ⚠️ 无逐字稿（可能没有字幕）
-  ✅ 已保存: wiki/来源/播客/2026-12-04 How To Start A Successful Clothing Brand - Rare Rabbit Found.md
+  ✅ 已保存: wiki/来源/播客/2026-12-05 Why All Brands Should Study Stanley Cup CEO Terence Reilly's.md
 
-📹 [3Im1AujeTiY] 做中东电商，公司注册在阿联酋还是沙特？
-   频道: Vanzbon Global - 万企帮国际企业服务 | 播放: 254
+📹 [x-eAYOOLW9k] From a Basement to a Billion Dollar Brand - The Greatest Founder Story You Never Heard
+   频道: Emma Grede | 播放: 383179
     Downloading subtitles (no cookies)...
   yt-dlp exit code: 1
   yt-dlp ERROR: WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
   No subtitle files downloaded
    ⚠️ 无逐字稿（可能没有字幕）
-  ✅ 已保存: wiki/来源/播客/2026-12-04 做中东电商，公司注册在阿联酋还是沙特？.md
+  ✅ 已保存: wiki/来源/播客/2026-12-05 From a Basement to a Billion Dollar Brand - The Greatest Fou.md
 
-✅ 完成！成功处理 2/2 个视频
-   累计已处理: 393 个
+📹 [3mmbGoq-RaA] 我赫爾曼·萊，24歲那年被公司裁員，於是我在雜貨店，加油站推銷薯片。兩位合伙人去世之後，我最終成為百事可樂的董事長，這是我創辦樂事薯片的故事。#企業家 #人物傳記 #紀錄片 #創業故事 #品牌故事
+   频道: 胖貓堂主 | 播放: 87692
+    Downloading subtitles (no cookies)...
+  yt-dlp exit code: 1
+  yt-dlp ERROR: WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+  No subtitle files downloaded
+   ⚠️ 无逐字稿（可能没有字幕）
+  ✅ 已保存: wiki/来源/播客/2026-12-05 我赫爾曼·萊，24歲那年被公司裁員，於是我在雜貨店，加油站推銷薯片。兩位合伙人去世之後，我最終成為百事可樂的董事長，這是.md
+
+📹 [M9jLT8Q0dXM] Silicon Valley's Mad and Broken Valuation System, and the Future of NeoLabs | A Conversation with...
+   频道: 硅谷101 and Silicon Valley 101 | 播放: 19837
+    Downloading subtitles (no cookies)...
+  yt-dlp exit code: 1
+  yt-dlp ERROR: WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+  No subtitle files downloaded
+   ⚠️ 无逐字稿（可能没有字幕）
+  ✅ 已保存: wiki/来源/播客/2026-12-05 Silicon Valley's Mad and Broken Valuation System, and the Fu.md
+
+📹 [hBe5Tgiekr0] 别只拼价格！全流域营销塑造的品牌力，才是中国品牌出海的核心打法！
+   频道: 程前朋友圈 | 播放: 11831
+    Downloading subtitles (no cookies)...
+  yt-dlp exit code: 1
+  yt-dlp ERROR: WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+  No subtitle files downloaded
+   ⚠️ 无逐字稿（可能没有字幕）
+  ✅ 已保存: wiki/来源/播客/2026-12-05 别只拼价格！全流域营销塑造的品牌力，才是中国品牌出海的核心打法！.md
+
+✅ 完成！成功处理 5/5 个视频
+   累计已处理: 398 个

@@ -1,8 +1,8 @@
 YouTube Podcast Scraper v1.0
-运行时间: 2026-12-23T08:16:59.137414
+运行时间: 2026-12-24T08:16:02.914075
 仓库根目录: /home/runner/work/hermes-podcast-scraper/hermes-podcast-scraper
 
-已处理视频: 423 个
+已处理视频: 425 个
 
 🔍 搜索: 品牌运营 创业故事 企业家 深度访谈
    找到 3 个视频
@@ -27,23 +27,23 @@ YouTube Podcast Scraper v1.0
 
 📊 本次待处理新视频: 2 个
 
-📹 [IRYfA1WjY0k] How Comfrt Made $500M in 3 Years (and Became #1 Clothing Brand on TikTok Shops)
-   频道: Davie Fogarty | 播放: 210759
+📹 [M5hWAL-lgsc] Epic Execution with David Kenney on Scaling Startups
+   频道: Give it a Nudge | 播放: 538
     Downloading subtitles (no cookies)...
   yt-dlp exit code: 1
   yt-dlp ERROR: WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
   No subtitle files downloaded
    ⚠️ 无逐字稿（可能没有字幕）
-  ✅ 已保存: wiki/来源/播客/2026-12-23 How Comfrt Made $500M in 3 Years (and Became #1 Clothing Bra.md
+  ✅ 已保存: wiki/来源/播客/2026-12-24 Epic Execution with David Kenney on Scaling Startups.md
 
-📹 [qcVXPYSZfro] 與Son對話 | 志雲大師 | 從食環署爭議看管理制度，為何職場會出現冗員？ | 張慧敏 | 職場慧眼 | 中文字幕
-   频道: 張慧敏Son姐話 | 播放: 30156
+📹 [cRQv9PMGvcg] Episode 64: How To Scale a Fintech Startup in 2027 with Rivo and AndrewStartups
+   频道: GrowthExpertz - Startup Growth Consultancy | 播放: 69
     Downloading subtitles (no cookies)...
   yt-dlp exit code: 1
   yt-dlp ERROR: WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
   No subtitle files downloaded
    ⚠️ 无逐字稿（可能没有字幕）
-  ✅ 已保存: wiki/来源/播客/2026-12-23 與Son對話 | 志雲大師 | 從食環署爭議看管理制度，為何職場會出現冗員？ | 張慧敏 | 職場慧眼 | 中文字幕.md
+  ✅ 已保存: wiki/来源/播客/2026-12-24 Episode 64: How To Scale a Fintech Startup in 2027 with Rivo.md
 
 ✅ 完成！成功处理 2/2 个视频
-   累计已处理: 425 个
+   累计已处理: 427 个

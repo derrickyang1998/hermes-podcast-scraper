@@ -1,8 +1,8 @@
 YouTube Podcast Scraper v1.0
-运行时间: 2026-12-26T08:07:21.388814
+运行时间: 2026-12-27T08:09:02.128559
 仓库根目录: /home/runner/work/hermes-podcast-scraper/hermes-podcast-scraper
 
-已处理视频: 428 个
+已处理视频: 430 个
 
 🔍 搜索: 品牌运营 创业故事 企业家 深度访谈
    找到 3 个视频
@@ -27,23 +27,23 @@ YouTube Podcast Scraper v1.0
 
 📊 本次待处理新视频: 2 个
 
-📹 [kIran6zpPIY] He Made $58,000 a Year… Then His Company Hit $1 Billion | Shawn Meaike
-   频道: School of Hard Knocks Podcast | 播放: 53994
+📹 [5FJfEgE9RNg] The Best Marketing Strategy For A New Business Or Product
+   频道: Rick Kettner | 播放: 525245
     Downloading subtitles (no cookies)...
   yt-dlp exit code: 1
-  yt-dlp ERROR: WARNING: [youtube] kIran6zpPIY: Unable to download webpage: HTTP Error 429: Too Many Requests (caused by <HTTPError 429: Too Many Requests>)
+  yt-dlp ERROR: WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
   No subtitle files downloaded
    ⚠️ 无逐字稿（可能没有字幕）
-  ✅ 已保存: wiki/来源/播客/2026-12-26 He Made $58,000 a Year… Then His Company Hit $1 Billion | Sh.md
+  ✅ 已保存: wiki/来源/播客/2026-12-27 The Best Marketing Strategy For A New Business Or Product.md
 
-📹 [xm-fzhKZTT0] 5个在2027年赚大钱的实际方法！让你获得远超你付出的回报！高收入，低竞争，门槛低，很多人还没发现...2027年赚钱创业稳赚不赔的思维框架
-   频道: 澳洲Henry | 播放: 10305
+📹 [44Qtq-Tk19M] 20 free salon marketing hacks to grow your beauty business
+   频道: Stephanie Mitchell | Hair & Beauty Pro Marketing | 播放: 80277
     Downloading subtitles (no cookies)...
   yt-dlp exit code: 1
-  yt-dlp ERROR: WARNING: [youtube] xm-fzhKZTT0: Unable to download webpage: HTTP Error 429: Too Many Requests (caused by <HTTPError 429: Too Many Requests>)
+  yt-dlp ERROR: WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
   No subtitle files downloaded
    ⚠️ 无逐字稿（可能没有字幕）
-  ✅ 已保存: wiki/来源/播客/2026-12-26 5个在2027年赚大钱的实际方法！让你获得远超你付出的回报！高收入，低竞争，门槛低，很多人还没发现...2027年赚钱创.md
+  ✅ 已保存: wiki/来源/播客/2026-12-27 20 free salon marketing hacks to grow your beauty business.md
 
 ✅ 完成！成功处理 2/2 个视频
-   累计已处理: 430 个
+   累计已处理: 432 个
